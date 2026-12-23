@@ -1,0 +1,18 @@
+lookup high 1 of 16 orbits 31 stabilizer 606528 seconds 2.57
+lookup high 2 of 16 orbits 34926 stabilizer 48 seconds 3.5
+lookup high 3 of 16 orbits 2236 stabilizer 864 seconds 3.84
+lookup high 4 of 16 orbits 183 stabilizer 23328 seconds 4.33
+lookup high 5 of 16 orbits 34926 stabilizer 48 seconds 5.25
+lookup high 6 of 16 orbits 12426 stabilizer 144 seconds 5.81
+lookup high 7 of 16 orbits 612 stabilizer 3888 seconds 6.1
+lookup high 8 of 16 orbits 16155 stabilizer 108 seconds 6.77
+lookup high 9 of 16 orbits 339 stabilizer 7776 seconds 7.06
+lookup high 10 of 16 orbits 24078 stabilizer 72 seconds 7.82
+lookup high 11 of 16 orbits 2370 stabilizer 864 seconds 8.17
+lookup high 12 of 16 orbits 1545 stabilizer 1296 seconds 8.47
+lookup high 13 of 16 orbits 23031 stabilizer 72 seconds 9.17
+lookup high 14 of 16 orbits 11766 stabilizer 144 seconds 9.67
+lookup high 15 of 16 orbits 2370 stabilizer 864 seconds 10.02
+lookup high 16 of 16 orbits 272 stabilizer 11232 seconds 10.35
+{'result': 'PASS', 'high_signatures': 59049, 'low_table_entries': 25509168, 'reconciled_orbit_weights': 167266, 'weighted_quotient': 94143178827, 'seconds': 11.262497100047767}
+canonical ID replay 167266

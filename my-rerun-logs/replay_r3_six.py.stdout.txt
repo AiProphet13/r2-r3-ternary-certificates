@@ -1,0 +1,9 @@
+dimension 1 all 364 reachable 4
+dimension 2 all 11011 reachable 30
+dimension 3 all 33880 reachable 387
+dimension 4 all 11011 reachable 1675
+dimension 5 all 364 reachable 247
+dimension 6 all 1 reachable 1
+direct two-fold circuits 164405 banks 1900
+direct parallel circuits 2849 banks 113
+{'result': 'PASS', 'representative_circuits': 167266, 'replayed_truth_entries': 4516182, 'two_fold_circuits': 164405, 'parallel_fold_circuits': 2849, 'nonaffine_triple_fold_circuits': 12, 'two_distinct_banks': 1900, 'parallel_distinct_banks': 113, 'actual_bank_square_checks': 7565, 'maximum_squares': 6, 'weighted_functions': 7625597484987, 'seconds': 10.208}

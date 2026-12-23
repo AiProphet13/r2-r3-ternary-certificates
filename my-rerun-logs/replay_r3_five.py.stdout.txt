@@ -1,0 +1,2 @@
+explicit source circuits 153963 unique paths 11976 verified distinct gate prefixes 12031
+{'result': 'PASS', 'replayed_orbits': 153963, 'truth_entries': 4157001, 'distinct_circuit_paths': 11976, 'distinct_gate_prefixes': 12031, 'selected_affine_permutations': 12587, 'seconds': 6.010594299994409}

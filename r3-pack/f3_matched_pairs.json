@@ -1,0 +1,1337 @@
+{
+  "result": "PASS",
+  "pairs": [
+    {
+      "ids": [
+        153,
+        259
+      ],
+      "equal_invariants": [
+        "degree",
+        "slice_rank",
+        "nonlinear_dimension"
+      ],
+      "records": [
+        {
+          "terms": [
+            {
+              "exponents": [
+                0,
+                0,
+                2
+              ],
+              "coefficient": 2
+            },
+            {
+              "exponents": [
+                0,
+                2,
+                1
+              ],
+              "coefficient": 1
+            },
+            {
+              "exponents": [
+                2,
+                0,
+                1
+              ],
+              "coefficient": 1
+            },
+            {
+              "exponents": [
+                2,
+                2,
+                0
+              ],
+              "coefficient": 1
+            }
+          ],
+          "truth": [
+            0,
+            2,
+            2,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            2,
+            1,
+            1,
+            2,
+            1,
+            0,
+            0,
+            1,
+            1,
+            2,
+            1,
+            1,
+            2,
+            1
+          ],
+          "degree": 4,
+          "axis_ranks": [
+            2,
+            2,
+            3
+          ],
+          "slice_rank": 2,
+          "cp_rank_lower": 3,
+          "cp_rank_upper": 3,
+          "nonlinear_dimension": 3,
+          "constant_nonzero_second_difference": true,
+          "structural_lower_bound": 3,
+          "atlas_id": 153,
+          "R": 3,
+          "stabilizer_order": 144,
+          "program": {
+            "gates": [
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                2,
+                2
+              ]
+            ],
+            "output": [
+              0,
+              0,
+              0,
+              0,
+              1,
+              1,
+              2
+            ]
+          },
+          "transport_sign": 1,
+          "input_map": [
+            0,
+            1,
+            2,
+            9,
+            10,
+            11,
+            18,
+            19,
+            20,
+            3,
+            4,
+            5,
+            12,
+            13,
+            14,
+            21,
+            22,
+            23,
+            6,
+            7,
+            8,
+            15,
+            16,
+            17,
+            24,
+            25,
+            26
+          ]
+        },
+        {
+          "terms": [
+            {
+              "exponents": [
+                0,
+                1,
+                1
+              ],
+              "coefficient": 2
+            },
+            {
+              "exponents": [
+                1,
+                2,
+                0
+              ],
+              "coefficient": 1
+            },
+            {
+              "exponents": [
+                2,
+                1,
+                1
+              ],
+              "coefficient": 1
+            }
+          ],
+          "truth": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            1,
+            0,
+            1,
+            2,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "degree": 4,
+          "axis_ranks": [
+            2,
+            2,
+            2
+          ],
+          "slice_rank": 2,
+          "cp_rank_lower": 2,
+          "cp_rank_upper": 2,
+          "nonlinear_dimension": 3,
+          "constant_nonzero_second_difference": false,
+          "structural_lower_bound": 4,
+          "atlas_id": 259,
+          "R": 6,
+          "stabilizer_order": 36,
+          "program": {
+            "gates": [
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                2,
+                1,
+                1
+              ],
+              [
+                2,
+                0,
+                2,
+                1,
+                0,
+                2
+              ],
+              [
+                0,
+                0,
+                2,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0,
+                1,
+                0,
+                2,
+                0,
+                1
+              ],
+              [
+                2,
+                2,
+                0,
+                1,
+                2,
+                2,
+                0,
+                1,
+                1
+              ]
+            ],
+            "output": [
+              1,
+              2,
+              0,
+              0,
+              2,
+              0,
+              1,
+              1,
+              0,
+              1
+            ]
+          },
+          "transport_sign": 1,
+          "input_map": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ]
+        }
+      ]
+    },
+    {
+      "ids": [
+        34,
+        259
+      ],
+      "equal_invariants": [
+        "degree",
+        "axis_ranks",
+        "slice_rank",
+        "cp_rank_lower",
+        "cp_rank_upper",
+        "nonlinear_dimension",
+        "constant_nonzero_second_difference",
+        "structural_lower_bound"
+      ],
+      "records": [
+        {
+          "terms": [
+            {
+              "exponents": [
+                1,
+                0,
+                1
+              ],
+              "coefficient": 1
+            },
+            {
+              "exponents": [
+                2,
+                2,
+                0
+              ],
+              "coefficient": 1
+            }
+          ],
+          "truth": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            1,
+            2,
+            0,
+            1,
+            2,
+            0,
+            0,
+            2,
+            1,
+            1,
+            0,
+            2,
+            1,
+            0,
+            2
+          ],
+          "degree": 4,
+          "axis_ranks": [
+            2,
+            2,
+            2
+          ],
+          "slice_rank": 2,
+          "cp_rank_lower": 2,
+          "cp_rank_upper": 2,
+          "nonlinear_dimension": 3,
+          "constant_nonzero_second_difference": false,
+          "structural_lower_bound": 4,
+          "atlas_id": 34,
+          "R": 4,
+          "stabilizer_order": 36,
+          "program": {
+            "gates": [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              [
+                2,
+                1,
+                0,
+                0,
+                2
+              ],
+              [
+                0,
+                0,
+                0,
+                2,
+                1,
+                2
+              ],
+              [
+                2,
+                1,
+                0,
+                2,
+                1,
+                2,
+                0
+              ]
+            ],
+            "output": [
+              1,
+              2,
+              0,
+              1,
+              2,
+              2,
+              2,
+              1
+            ]
+          },
+          "transport_sign": 1,
+          "input_map": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ]
+        },
+        {
+          "terms": [
+            {
+              "exponents": [
+                0,
+                1,
+                1
+              ],
+              "coefficient": 2
+            },
+            {
+              "exponents": [
+                1,
+                2,
+                0
+              ],
+              "coefficient": 1
+            },
+            {
+              "exponents": [
+                2,
+                1,
+                1
+              ],
+              "coefficient": 1
+            }
+          ],
+          "truth": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            1,
+            0,
+            1,
+            2,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "degree": 4,
+          "axis_ranks": [
+            2,
+            2,
+            2
+          ],
+          "slice_rank": 2,
+          "cp_rank_lower": 2,
+          "cp_rank_upper": 2,
+          "nonlinear_dimension": 3,
+          "constant_nonzero_second_difference": false,
+          "structural_lower_bound": 4,
+          "atlas_id": 259,
+          "R": 6,
+          "stabilizer_order": 36,
+          "program": {
+            "gates": [
+              [
+                0,
+                1,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                2,
+                1,
+                1
+              ],
+              [
+                2,
+                0,
+                2,
+                1,
+                0,
+                2
+              ],
+              [
+                0,
+                0,
+                2,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0,
+                1,
+                0,
+                2,
+                0,
+                1
+              ],
+              [
+                2,
+                2,
+                0,
+                1,
+                2,
+                2,
+                0,
+                1,
+                1
+              ]
+            ],
+            "output": [
+              1,
+              2,
+              0,
+              0,
+              2,
+              0,
+              1,
+              1,
+              0,
+              1
+            ]
+          },
+          "transport_sign": 1,
+          "input_map": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ]
+        }
+      ]
+    },
+    {
+      "ids": [
+        71,
+        869
+      ],
+      "equal_invariants": [
+        "degree",
+        "axis_ranks",
+        "slice_rank",
+        "cp_rank_lower",
+        "cp_rank_upper",
+        "nonlinear_dimension"
+      ],
+      "records": [
+        {
+          "terms": [
+            {
+              "exponents": [
+                0,
+                0,
+                2
+              ],
+              "coefficient": 1
+            },
+            {
+              "exponents": [
+                1,
+                1,
+                1
+              ],
+              "coefficient": 1
+            },
+            {
+              "exponents": [
+                2,
+                2,
+                0
+              ],
+              "coefficient": 1
+            }
+          ],
+          "truth": [
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          "degree": 4,
+          "axis_ranks": [
+            3,
+            3,
+            3
+          ],
+          "slice_rank": 3,
+          "cp_rank_lower": 3,
+          "cp_rank_upper": 3,
+          "nonlinear_dimension": 3,
+          "constant_nonzero_second_difference": true,
+          "structural_lower_bound": 3,
+          "atlas_id": 71,
+          "R": 3,
+          "stabilizer_order": 72,
+          "program": {
+            "gates": [
+              [
+                0,
+                2,
+                1,
+                0
+              ],
+              [
+                0,
+                2,
+                2,
+                0,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                1,
+                1,
+                2
+              ]
+            ],
+            "output": [
+              2,
+              0,
+              0,
+              1,
+              1,
+              2,
+              1
+            ]
+          },
+          "transport_sign": 1,
+          "input_map": [
+            0,
+            1,
+            2,
+            9,
+            10,
+            11,
+            18,
+            19,
+            20,
+            3,
+            4,
+            5,
+            12,
+            13,
+            14,
+            21,
+            22,
+            23,
+            6,
+            7,
+            8,
+            15,
+            16,
+            17,
+            24,
+            25,
+            26
+          ]
+        },
+        {
+          "terms": [
+            {
+              "exponents": [
+                0,
+                1,
+                1
+              ],
+              "coefficient": 1
+            },
+            {
+              "exponents": [
+                0,
+                2,
+                0
+              ],
+              "coefficient": 2
+            },
+            {
+              "exponents": [
+                1,
+                2,
+                0
+              ],
+              "coefficient": 1
+            },
+            {
+              "exponents": [
+                2,
+                0,
+                0
+              ],
+              "coefficient": 2
+            },
+            {
+              "exponents": [
+                2,
+                0,
+                2
+              ],
+              "coefficient": 1
+            },
+            {
+              "exponents": [
+                2,
+                2,
+                0
+              ],
+              "coefficient": 1
+            }
+          ],
+          "truth": [
+            0,
+            0,
+            0,
+            2,
+            0,
+            1,
+            2,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            2,
+            2,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0
+          ],
+          "degree": 4,
+          "axis_ranks": [
+            3,
+            3,
+            3
+          ],
+          "slice_rank": 3,
+          "cp_rank_lower": 3,
+          "cp_rank_upper": 3,
+          "nonlinear_dimension": 3,
+          "constant_nonzero_second_difference": false,
+          "structural_lower_bound": 4,
+          "atlas_id": 869,
+          "R": 6,
+          "stabilizer_order": 2,
+          "program": {
+            "gates": [
+              [
+                0,
+                1,
+                0,
+                1
+              ],
+              [
+                2,
+                2,
+                0,
+                1,
+                1
+              ],
+              [
+                1,
+                0,
+                0,
+                1,
+                1,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                1,
+                2,
+                2
+              ],
+              [
+                0,
+                0,
+                1,
+                1,
+                0,
+                1,
+                1,
+                2
+              ],
+              [
+                1,
+                2,
+                1,
+                0,
+                2,
+                2,
+                2,
+                2,
+                1
+              ]
+            ],
+            "output": [
+              0,
+              2,
+              0,
+              0,
+              1,
+              2,
+              1,
+              2,
+              0,
+              1
+            ]
+          },
+          "transport_sign": 1,
+          "input_map": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ]
+        }
+      ]
+    },
+    {
+      "ids": [
+        5189,
+        2945
+      ],
+      "equal_invariants": [
+        "degree",
+        "axis_ranks",
+        "slice_rank",
+        "cp_rank_lower",
+        "cp_rank_upper",
+        "nonlinear_dimension",
+        "constant_nonzero_second_difference",
+        "structural_lower_bound"
+      ],
+      "records": [
+        {
+          "terms": [
+            {
+              "exponents": [
+                2,
+                0,
+                1
+              ],
+              "coefficient": 1
+            },
+            {
+              "exponents": [
+                2,
+                0,
+                2
+              ],
+              "coefficient": 1
+            },
+            {
+              "exponents": [
+                2,
+                2,
+                1
+              ],
+              "coefficient": 1
+            }
+          ],
+          "truth": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            2
+          ],
+          "degree": 5,
+          "axis_ranks": [
+            1,
+            2,
+            2
+          ],
+          "slice_rank": 1,
+          "cp_rank_lower": 2,
+          "cp_rank_upper": 2,
+          "nonlinear_dimension": 3,
+          "constant_nonzero_second_difference": false,
+          "structural_lower_bound": 4,
+          "atlas_id": 5189,
+          "R": 4,
+          "stabilizer_order": 12,
+          "program": {
+            "gates": [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              [
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                0,
+                0,
+                1,
+                2,
+                0
+              ],
+              [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1,
+                1
+              ]
+            ],
+            "output": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              2
+            ]
+          },
+          "transport_sign": 1,
+          "input_map": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ]
+        },
+        {
+          "terms": [
+            {
+              "exponents": [
+                2,
+                0,
+                1
+              ],
+              "coefficient": 2
+            },
+            {
+              "exponents": [
+                2,
+                1,
+                0
+              ],
+              "coefficient": 1
+            },
+            {
+              "exponents": [
+                2,
+                2,
+                1
+              ],
+              "coefficient": 1
+            }
+          ],
+          "truth": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            0,
+            2,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2
+          ],
+          "degree": 5,
+          "axis_ranks": [
+            1,
+            2,
+            2
+          ],
+          "slice_rank": 1,
+          "cp_rank_lower": 2,
+          "cp_rank_upper": 2,
+          "nonlinear_dimension": 3,
+          "constant_nonzero_second_difference": false,
+          "structural_lower_bound": 4,
+          "atlas_id": 2945,
+          "R": 6,
+          "stabilizer_order": 36,
+          "program": {
+            "gates": [
+              [
+                0,
+                0,
+                1,
+                0
+              ],
+              [
+                1,
+                0,
+                0,
+                1,
+                1
+              ],
+              [
+                2,
+                0,
+                0,
+                1,
+                0,
+                2
+              ],
+              [
+                0,
+                0,
+                0,
+                1,
+                0,
+                0,
+                0
+              ],
+              [
+                1,
+                1,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              [
+                2,
+                1,
+                2,
+                2,
+                0,
+                1,
+                0,
+                2,
+                1
+              ]
+            ],
+            "output": [
+              2,
+              0,
+              2,
+              2,
+              2,
+              1,
+              2,
+              1,
+              0,
+              1
+            ]
+          },
+          "transport_sign": 1,
+          "input_map": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ]
+        }
+      ]
+    }
+  ],
+  "additional_triple_fold_probes": 7,
+  "additional_parallel_probes": 16,
+  "additional_truth_entries": 621
+}

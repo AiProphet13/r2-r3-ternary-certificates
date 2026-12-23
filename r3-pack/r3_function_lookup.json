@@ -1,0 +1,8 @@
+{
+  "result": "PASS",
+  "high_signatures": 59049,
+  "low_table_entries": 25509168,
+  "reconciled_orbit_weights": 167266,
+  "weighted_quotient": 94143178827,
+  "seconds": 10.201246407001236
+}

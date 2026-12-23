@@ -1,0 +1,458 @@
+{
+  "result": "PASS",
+  "levels": [
+    {
+      "dimension": 1,
+      "flag_representatives": 1,
+      "distinct_RREF": 1,
+      "signature_classes": 1,
+      "collision_subspaces": 0,
+      "exact_subspace_orbits": 1,
+      "collision_details": []
+    },
+    {
+      "dimension": 2,
+      "flag_representatives": 2,
+      "distinct_RREF": 2,
+      "signature_classes": 2,
+      "collision_subspaces": 0,
+      "exact_subspace_orbits": 2,
+      "collision_details": []
+    },
+    {
+      "dimension": 3,
+      "flag_representatives": 14,
+      "distinct_RREF": 13,
+      "signature_classes": 12,
+      "collision_subspaces": 2,
+      "exact_subspace_orbits": 12,
+      "collision_details": [
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 11,
+          "anchor_stabilizer": 36
+        }
+      ]
+    },
+    {
+      "dimension": 4,
+      "flag_representatives": 313,
+      "distinct_RREF": 261,
+      "signature_classes": 165,
+      "collision_subspaces": 164,
+      "exact_subspace_orbits": 167,
+      "collision_details": [
+        {
+          "size": 3,
+          "merged_orbits": 1,
+          "anchor": 32,
+          "anchor_stabilizer": 216
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 40,
+          "anchor_stabilizer": 24
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 57,
+          "anchor_stabilizer": 4
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 7,
+          "anchor_stabilizer": 324
+        },
+        {
+          "size": 3,
+          "merged_orbits": 1,
+          "anchor": 10,
+          "anchor_stabilizer": 36
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 12,
+          "anchor_stabilizer": 36
+        },
+        {
+          "size": 3,
+          "merged_orbits": 1,
+          "anchor": 16,
+          "anchor_stabilizer": 2
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 427,
+          "anchor_stabilizer": 2
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 4,
+          "anchor_stabilizer": 1296
+        },
+        {
+          "size": 3,
+          "merged_orbits": 1,
+          "anchor": 11,
+          "anchor_stabilizer": 36
+        },
+        {
+          "size": 3,
+          "merged_orbits": 1,
+          "anchor": 72,
+          "anchor_stabilizer": 36
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 154,
+          "anchor_stabilizer": 36
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 1165,
+          "anchor_stabilizer": 8
+        },
+        {
+          "size": 3,
+          "merged_orbits": 1,
+          "anchor": 148,
+          "anchor_stabilizer": 4
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 65,
+          "anchor_stabilizer": 8
+        },
+        {
+          "size": 4,
+          "merged_orbits": 1,
+          "anchor": 10,
+          "anchor_stabilizer": 36
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 40,
+          "anchor_stabilizer": 24
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 10,
+          "anchor_stabilizer": 36
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 11,
+          "anchor_stabilizer": 36
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 5189,
+          "anchor_stabilizer": 12
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 44681,
+          "anchor_stabilizer": 4
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 45329,
+          "anchor_stabilizer": 4
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 25349,
+          "anchor_stabilizer": 4
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 25349,
+          "anchor_stabilizer": 4
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 12605,
+          "anchor_stabilizer": 2
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 13010,
+          "anchor_stabilizer": 2
+        },
+        {
+          "size": 3,
+          "merged_orbits": 1,
+          "anchor": 11,
+          "anchor_stabilizer": 36
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 18,
+          "anchor_stabilizer": 8
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 61,
+          "anchor_stabilizer": 4
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 26,
+          "anchor_stabilizer": 4
+        },
+        {
+          "size": 3,
+          "merged_orbits": 1,
+          "anchor": 57,
+          "anchor_stabilizer": 4
+        },
+        {
+          "size": 3,
+          "merged_orbits": 1,
+          "anchor": 56,
+          "anchor_stabilizer": 2
+        },
+        {
+          "size": 3,
+          "merged_orbits": 1,
+          "anchor": 56,
+          "anchor_stabilizer": 2
+        },
+        {
+          "size": 3,
+          "merged_orbits": 1,
+          "anchor": 379,
+          "anchor_stabilizer": 6
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 372,
+          "anchor_stabilizer": 2
+        },
+        {
+          "size": 3,
+          "merged_orbits": 1,
+          "anchor": 394,
+          "anchor_stabilizer": 2
+        },
+        {
+          "size": 3,
+          "merged_orbits": 1,
+          "anchor": 422,
+          "anchor_stabilizer": 3
+        },
+        {
+          "size": 3,
+          "merged_orbits": 1,
+          "anchor": 9,
+          "anchor_stabilizer": 36
+        },
+        {
+          "size": 3,
+          "merged_orbits": 1,
+          "anchor": 9,
+          "anchor_stabilizer": 36
+        },
+        {
+          "size": 3,
+          "merged_orbits": 1,
+          "anchor": 9,
+          "anchor_stabilizer": 36
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 16,
+          "anchor_stabilizer": 2
+        },
+        {
+          "size": 4,
+          "merged_orbits": 2,
+          "anchor": 32,
+          "anchor_stabilizer": 216
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 32,
+          "anchor_stabilizer": 216
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 57,
+          "anchor_stabilizer": 4
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 400,
+          "anchor_stabilizer": 2
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 406,
+          "anchor_stabilizer": 2
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 7,
+          "anchor_stabilizer": 324
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 16,
+          "anchor_stabilizer": 2
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 426,
+          "anchor_stabilizer": 1
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 422,
+          "anchor_stabilizer": 3
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 9,
+          "anchor_stabilizer": 36
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 421,
+          "anchor_stabilizer": 1
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 5798,
+          "anchor_stabilizer": 2
+        },
+        {
+          "size": 3,
+          "merged_orbits": 1,
+          "anchor": 439,
+          "anchor_stabilizer": 2
+        },
+        {
+          "size": 3,
+          "merged_orbits": 1,
+          "anchor": 372,
+          "anchor_stabilizer": 2
+        },
+        {
+          "size": 4,
+          "merged_orbits": 1,
+          "anchor": 379,
+          "anchor_stabilizer": 6
+        },
+        {
+          "size": 3,
+          "merged_orbits": 1,
+          "anchor": 400,
+          "anchor_stabilizer": 2
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 394,
+          "anchor_stabilizer": 2
+        },
+        {
+          "size": 3,
+          "merged_orbits": 1,
+          "anchor": 383,
+          "anchor_stabilizer": 1
+        },
+        {
+          "size": 3,
+          "merged_orbits": 1,
+          "anchor": 383,
+          "anchor_stabilizer": 1
+        },
+        {
+          "size": 3,
+          "merged_orbits": 1,
+          "anchor": 10,
+          "anchor_stabilizer": 36
+        },
+        {
+          "size": 2,
+          "merged_orbits": 2,
+          "anchor": 9162,
+          "anchor_stabilizer": 6
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 394,
+          "anchor_stabilizer": 2
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 383,
+          "anchor_stabilizer": 1
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 427,
+          "anchor_stabilizer": 2
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 433,
+          "anchor_stabilizer": 2
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 421,
+          "anchor_stabilizer": 1
+        },
+        {
+          "size": 2,
+          "merged_orbits": 1,
+          "anchor": 372,
+          "anchor_stabilizer": 2
+        }
+      ]
+    }
+  ],
+  "seconds": 5.060467897001217
+}

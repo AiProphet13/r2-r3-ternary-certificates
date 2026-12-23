@@ -1,0 +1,1 @@
+{'result': 'PASS', 'unreduced_projective_square_inputs': 1093, 'V4_parents': 261, 'candidate_outputs_tested': 23107113, 'covered_orbits': 153963, 'uncovered_orbits': 13303, 'seconds': 6.755794600001536}

@@ -1,0 +1,500 @@
+{
+  "result": "PASS",
+  "structured": 19,
+  "random": 200,
+  "seed": 20261219,
+  "beam_width": 24,
+  "truth_entries": 5913,
+  "transported_truth_entries": 3456,
+  "transport_tests": 128,
+  "distinct_cached_representatives": 215,
+  "beam_status": {
+    "beam_optimal_certified": 11,
+    "beam_suboptimal_corrected": 4,
+    "exact_atlas_fallback": 204
+  },
+  "random_exact_R_hist": {
+    "5": 178,
+    "6": 21,
+    "4": 1
+  },
+  "random_slice_rank_hist": {
+    "3": 200
+  },
+  "structured_legacy_misses": 15,
+  "structured_new_misses": 4,
+  "coordinate_slice_rank_variation": [
+    [
+      9,
+      2
+    ],
+    [
+      9,
+      3
+    ],
+    [
+      10,
+      2
+    ],
+    [
+      10,
+      3
+    ],
+    [
+      11,
+      2
+    ],
+    [
+      11,
+      3
+    ],
+    [
+      12,
+      2
+    ],
+    [
+      12,
+      3
+    ]
+  ],
+  "seconds": 13.14,
+  "structured_rows": [
+    {
+      "name": "zero",
+      "kind": "structured",
+      "degree": 0,
+      "axis_ranks": [
+        0,
+        0,
+        0
+      ],
+      "slice_rank": 0,
+      "cp_rank_lower": 0,
+      "cp_rank_upper": 0,
+      "nonlinear_dimension": 0,
+      "constant_nonzero_second_difference": false,
+      "structural_lower_bound": 0,
+      "atlas_id": 0,
+      "stabilizer_order": 606528,
+      "R": 0,
+      "beam_R": 0,
+      "legacy_R": 0,
+      "beam_candidates": 0,
+      "status": "beam_optimal_certified"
+    },
+    {
+      "name": "constant",
+      "kind": "structured",
+      "degree": 0,
+      "axis_ranks": [
+        1,
+        1,
+        1
+      ],
+      "slice_rank": 1,
+      "cp_rank_lower": 1,
+      "cp_rank_upper": 1,
+      "nonlinear_dimension": 0,
+      "constant_nonzero_second_difference": false,
+      "structural_lower_bound": 0,
+      "atlas_id": 0,
+      "stabilizer_order": 606528,
+      "R": 0,
+      "beam_R": 0,
+      "legacy_R": 0,
+      "beam_candidates": 0,
+      "status": "beam_optimal_certified"
+    },
+    {
+      "name": "affine_sum",
+      "kind": "structured",
+      "degree": 1,
+      "axis_ranks": [
+        2,
+        2,
+        2
+      ],
+      "slice_rank": 2,
+      "cp_rank_lower": 3,
+      "cp_rank_upper": 3,
+      "nonlinear_dimension": 0,
+      "constant_nonzero_second_difference": false,
+      "structural_lower_bound": 0,
+      "atlas_id": 0,
+      "stabilizer_order": 606528,
+      "R": 0,
+      "beam_R": 0,
+      "legacy_R": 0,
+      "beam_candidates": 0,
+      "status": "beam_optimal_certified"
+    },
+    {
+      "name": "rank1_quad",
+      "kind": "structured",
+      "degree": 2,
+      "axis_ranks": [
+        1,
+        1,
+        1
+      ],
+      "slice_rank": 1,
+      "cp_rank_lower": 1,
+      "cp_rank_upper": 1,
+      "nonlinear_dimension": 1,
+      "constant_nonzero_second_difference": true,
+      "structural_lower_bound": 1,
+      "atlas_id": 1,
+      "stabilizer_order": 23328,
+      "R": 1,
+      "beam_R": 1,
+      "legacy_R": 1,
+      "beam_candidates": 9,
+      "status": "beam_optimal_certified"
+    },
+    {
+      "name": "bilinear_xy",
+      "kind": "structured",
+      "degree": 2,
+      "axis_ranks": [
+        1,
+        1,
+        1
+      ],
+      "slice_rank": 1,
+      "cp_rank_lower": 1,
+      "cp_rank_upper": 1,
+      "nonlinear_dimension": 2,
+      "constant_nonzero_second_difference": true,
+      "structural_lower_bound": 2,
+      "atlas_id": 2,
+      "stabilizer_order": 3888,
+      "R": 2,
+      "beam_R": 2,
+      "legacy_R": null,
+      "beam_candidates": 59,
+      "status": "beam_optimal_certified"
+    },
+    {
+      "name": "quadratic_rank3",
+      "kind": "structured",
+      "degree": 2,
+      "axis_ranks": [
+        2,
+        2,
+        2
+      ],
+      "slice_rank": 2,
+      "cp_rank_lower": 3,
+      "cp_rank_upper": 3,
+      "nonlinear_dimension": 3,
+      "constant_nonzero_second_difference": true,
+      "structural_lower_bound": 3,
+      "atlas_id": 4,
+      "stabilizer_order": 1296,
+      "R": 3,
+      "beam_R": 3,
+      "legacy_R": null,
+      "beam_candidates": 146,
+      "status": "beam_optimal_certified"
+    },
+    {
+      "name": "sum_of_products",
+      "kind": "structured",
+      "degree": 2,
+      "axis_ranks": [
+        2,
+        2,
+        2
+      ],
+      "slice_rank": 2,
+      "cp_rank_lower": 3,
+      "cp_rank_upper": 3,
+      "nonlinear_dimension": 3,
+      "constant_nonzero_second_difference": true,
+      "structural_lower_bound": 3,
+      "atlas_id": 4,
+      "stabilizer_order": 1296,
+      "R": 3,
+      "beam_R": 4,
+      "legacy_R": null,
+      "beam_candidates": 624,
+      "status": "beam_suboptimal_corrected"
+    },
+    {
+      "name": "cubic_xy2",
+      "kind": "structured",
+      "degree": 3,
+      "axis_ranks": [
+        1,
+        1,
+        1
+      ],
+      "slice_rank": 1,
+      "cp_rank_lower": 1,
+      "cp_rank_upper": 1,
+      "nonlinear_dimension": 2,
+      "constant_nonzero_second_difference": false,
+      "structural_lower_bound": 3,
+      "atlas_id": 5,
+      "stabilizer_order": 648,
+      "R": 3,
+      "beam_R": 3,
+      "legacy_R": null,
+      "beam_candidates": 147,
+      "status": "beam_optimal_certified"
+    },
+    {
+      "name": "cubic_xyz",
+      "kind": "structured",
+      "degree": 3,
+      "axis_ranks": [
+        1,
+        1,
+        1
+      ],
+      "slice_rank": 1,
+      "cp_rank_lower": 1,
+      "cp_rank_upper": 1,
+      "nonlinear_dimension": 3,
+      "constant_nonzero_second_difference": false,
+      "structural_lower_bound": 4,
+      "atlas_id": 17,
+      "stabilizer_order": 48,
+      "R": 4,
+      "beam_R": 4,
+      "legacy_R": null,
+      "beam_candidates": 1032,
+      "status": "beam_optimal_certified"
+    },
+    {
+      "name": "atlas_29_deg3",
+      "kind": "structured",
+      "degree": 3,
+      "axis_ranks": [
+        3,
+        3,
+        3
+      ],
+      "slice_rank": 3,
+      "cp_rank_lower": 4,
+      "cp_rank_upper": 4,
+      "nonlinear_dimension": 3,
+      "constant_nonzero_second_difference": false,
+      "structural_lower_bound": 4,
+      "atlas_id": 29,
+      "stabilizer_order": 78,
+      "R": 6,
+      "beam_R": null,
+      "legacy_R": null,
+      "beam_candidates": 3265,
+      "status": "exact_atlas_fallback"
+    },
+    {
+      "name": "atlas_259_deg4",
+      "kind": "structured",
+      "degree": 4,
+      "axis_ranks": [
+        2,
+        2,
+        2
+      ],
+      "slice_rank": 2,
+      "cp_rank_lower": 2,
+      "cp_rank_upper": 2,
+      "nonlinear_dimension": 3,
+      "constant_nonzero_second_difference": false,
+      "structural_lower_bound": 4,
+      "atlas_id": 259,
+      "stabilizer_order": 36,
+      "R": 6,
+      "beam_R": null,
+      "legacy_R": null,
+      "beam_candidates": 3212,
+      "status": "exact_atlas_fallback"
+    },
+    {
+      "name": "point_indicator",
+      "kind": "structured",
+      "degree": 6,
+      "axis_ranks": [
+        1,
+        1,
+        1
+      ],
+      "slice_rank": 1,
+      "cp_rank_lower": 1,
+      "cp_rank_upper": 1,
+      "nonlinear_dimension": 3,
+      "constant_nonzero_second_difference": false,
+      "structural_lower_bound": 5,
+      "atlas_id": 166999,
+      "stabilizer_order": 11232,
+      "R": 5,
+      "beam_R": 5,
+      "legacy_R": null,
+      "beam_candidates": 1166,
+      "status": "beam_optimal_certified"
+    },
+    {
+      "name": "symmetric_quartic",
+      "kind": "structured",
+      "degree": 4,
+      "axis_ranks": [
+        2,
+        2,
+        2
+      ],
+      "slice_rank": 2,
+      "cp_rank_lower": 3,
+      "cp_rank_upper": 3,
+      "nonlinear_dimension": 3,
+      "constant_nonzero_second_difference": false,
+      "structural_lower_bound": 4,
+      "atlas_id": 1191,
+      "stabilizer_order": 48,
+      "R": 4,
+      "beam_R": 5,
+      "legacy_R": null,
+      "beam_candidates": 1578,
+      "status": "beam_suboptimal_corrected"
+    },
+    {
+      "name": "ap_indicator",
+      "kind": "structured",
+      "degree": 2,
+      "axis_ranks": [
+        3,
+        3,
+        3
+      ],
+      "slice_rank": 3,
+      "cp_rank_lower": 4,
+      "cp_rank_upper": 6,
+      "nonlinear_dimension": 1,
+      "constant_nonzero_second_difference": true,
+      "structural_lower_bound": 1,
+      "atlas_id": 1,
+      "stabilizer_order": 23328,
+      "R": 1,
+      "beam_R": 3,
+      "legacy_R": null,
+      "beam_candidates": 373,
+      "status": "beam_suboptimal_corrected"
+    },
+    {
+      "name": "distinct_ap",
+      "kind": "structured",
+      "degree": 4,
+      "axis_ranks": [
+        3,
+        3,
+        3
+      ],
+      "slice_rank": 3,
+      "cp_rank_lower": 4,
+      "cp_rank_upper": 6,
+      "nonlinear_dimension": 2,
+      "constant_nonzero_second_difference": false,
+      "structural_lower_bound": 3,
+      "atlas_id": 33,
+      "stabilizer_order": 648,
+      "R": 3,
+      "beam_R": 5,
+      "legacy_R": null,
+      "beam_candidates": 1266,
+      "status": "beam_suboptimal_corrected"
+    },
+    {
+      "name": "majority_plus1",
+      "kind": "structured",
+      "degree": 6,
+      "axis_ranks": [
+        2,
+        2,
+        2
+      ],
+      "slice_rank": 2,
+      "cp_rank_lower": 3,
+      "cp_rank_upper": 3,
+      "nonlinear_dimension": 3,
+      "constant_nonzero_second_difference": false,
+      "structural_lower_bound": 5,
+      "atlas_id": 90836,
+      "stabilizer_order": 48,
+      "R": 5,
+      "beam_R": null,
+      "legacy_R": null,
+      "beam_candidates": 3610,
+      "status": "exact_atlas_fallback"
+    },
+    {
+      "name": "positive_sum",
+      "kind": "structured",
+      "degree": 6,
+      "axis_ranks": [
+        3,
+        3,
+        3
+      ],
+      "slice_rank": 3,
+      "cp_rank_lower": 4,
+      "cp_rank_upper": 6,
+      "nonlinear_dimension": 3,
+      "constant_nonzero_second_difference": false,
+      "structural_lower_bound": 5,
+      "atlas_id": 167161,
+      "stabilizer_order": 24,
+      "R": 5,
+      "beam_R": null,
+      "legacy_R": null,
+      "beam_candidates": 3518,
+      "status": "exact_atlas_fallback"
+    },
+    {
+      "name": "nonzero_parity",
+      "kind": "structured",
+      "degree": 6,
+      "axis_ranks": [
+        2,
+        2,
+        2
+      ],
+      "slice_rank": 2,
+      "cp_rank_lower": 2,
+      "cp_rank_upper": 2,
+      "nonlinear_dimension": 3,
+      "constant_nonzero_second_difference": false,
+      "structural_lower_bound": 5,
+      "atlas_id": 90866,
+      "stabilizer_order": 48,
+      "R": 5,
+      "beam_R": 5,
+      "legacy_R": null,
+      "beam_candidates": 1234,
+      "status": "beam_optimal_certified"
+    },
+    {
+      "name": "all_nonzero",
+      "kind": "structured",
+      "degree": 6,
+      "axis_ranks": [
+        1,
+        1,
+        1
+      ],
+      "slice_rank": 1,
+      "cp_rank_lower": 1,
+      "cp_rank_upper": 1,
+      "nonlinear_dimension": 3,
+      "constant_nonzero_second_difference": false,
+      "structural_lower_bound": 5,
+      "atlas_id": 55898,
+      "stabilizer_order": 48,
+      "R": 5,
+      "beam_R": 5,
+      "legacy_R": null,
+      "beam_candidates": 1524,
+      "status": "beam_optimal_certified"
+    }
+  ]
+}

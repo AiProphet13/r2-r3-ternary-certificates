@@ -1,0 +1,672 @@
+{
+  "result": "PASS",
+  "model": "periodic 1+1d Z3 pure gauge holonomy transfer matrix",
+  "cases": 44,
+  "preserved_cases": 28,
+  "max_unbroken_echo": 8.260735702322919e-31,
+  "broken_cases": 16,
+  "minimum_broken_echo": 1.7391829364844742e-06,
+  "rows": [
+    {
+      "L": 2,
+      "beta": 0.2,
+      "broken_eps": 0,
+      "states": 9,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        1.0000000000000002,
+        0.010907685771836637,
+        0.010907685771836373
+      ],
+      "gap_lattice_units": 4.518287621542749,
+      "echo_norm": 1.1478542468547926e-31,
+      "commutator_frobenius": 6.798699777552591e-17
+    },
+    {
+      "L": 2,
+      "beta": 0.5,
+      "broken_eps": 0,
+      "states": 9,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        1.0000000000000002,
+        0.07361132272359193,
+        0.07361132272359182
+      ],
+      "gap_lattice_units": 2.6089564237265246,
+      "echo_norm": 1.1324468072996945e-31,
+      "commutator_frobenius": 9.614813431917819e-17
+    },
+    {
+      "L": 2,
+      "beta": 1,
+      "broken_eps": 0,
+      "states": 9,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        0.9999999999999998,
+        0.2885383743156776,
+        0.28853837431567736
+      ],
+      "gap_lattice_units": 1.2429271886535385,
+      "echo_norm": 3.6977854932234923e-32,
+      "commutator_frobenius": 1.1775693440128312e-16
+    },
+    {
+      "L": 2,
+      "beta": 2,
+      "broken_eps": 0,
+      "states": 9,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        1.0000000000000002,
+        0.7467802792045434,
+        0.7467802792045432
+      ],
+      "gap_lattice_units": 0.2919842747273251,
+      "echo_norm": 5.777789833161708e-32,
+      "commutator_frobenius": 1.9229626863835638e-16
+    },
+    {
+      "L": 2,
+      "beta": 4,
+      "broken_eps": 0,
+      "states": 9,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        1.0000000000000002,
+        0.9852556074541244,
+        0.9852556074541243
+      ],
+      "gap_lattice_units": 0.014854171520912103,
+      "echo_norm": 3.8142440695481585e-32,
+      "commutator_frobenius": 0.0
+    },
+    {
+      "L": 2,
+      "beta": 8,
+      "broken_eps": 0,
+      "states": 9,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        1.0000000000000002,
+        0.9999631355186447,
+        0.9999631355186447
+      ],
+      "gap_lattice_units": 3.686516086747294e-05,
+      "echo_norm": 3.6981616610297845e-32,
+      "commutator_frobenius": 1.9229626863835638e-16
+    },
+    {
+      "L": 2,
+      "beta": 16,
+      "broken_eps": 0,
+      "states": 9,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        1.0000000000000002,
+        0.9999999997734921,
+        0.9999999997734921
+      ],
+      "gap_lattice_units": 2.2650814558606078e-10,
+      "echo_norm": 3.6977854940844506e-32,
+      "commutator_frobenius": 1.58294564521699e-26
+    },
+    {
+      "L": 2,
+      "beta": 2,
+      "broken_eps": 0.001,
+      "states": 9,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        0.9999871154383216,
+        0.7467707373726185,
+        0.7467707373726182
+      ],
+      "gap_lattice_units": 0.2919841674592662,
+      "echo_norm": 1.7391829364846699e-06,
+      "commutator_frobenius": 0.002882535577533015
+    },
+    {
+      "L": 2,
+      "beta": 2,
+      "broken_eps": 0.01,
+      "states": 9,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        0.9986367751282481,
+        0.7457702848863128,
+        0.7457702848863127
+      ],
+      "gap_lattice_units": 0.2919735003969919,
+      "echo_norm": 0.00017494020829799425,
+      "commutator_frobenius": 0.02891394118259032
+    },
+    {
+      "L": 2,
+      "beta": 2,
+      "broken_eps": 0.1,
+      "states": 9,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        0.8951097923767036,
+        0.6691979650137861,
+        0.669197965013786
+      ],
+      "gap_lattice_units": 0.29086645561349367,
+      "echo_norm": 0.015151587225793458,
+      "commutator_frobenius": 0.269461347895217
+    },
+    {
+      "L": 2,
+      "beta": 2,
+      "broken_eps": 0.5,
+      "states": 9,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        0.5200998747941832,
+        0.399277786607275,
+        0.399277786607275
+      ],
+      "gap_lattice_units": 0.2643634783589277,
+      "echo_norm": 0.13803737192254223,
+      "commutator_frobenius": 0.818180913741031
+    },
+    {
+      "L": 3,
+      "beta": 0.2,
+      "broken_eps": 0,
+      "states": 27,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        1.0,
+        0.0011391972488268578,
+        0.0011391972488267173
+      ],
+      "gap_lattice_units": 6.777431432314123,
+      "echo_norm": 2.7438552488144115e-32,
+      "commutator_frobenius": 5.238750013840908e-17
+    },
+    {
+      "L": 3,
+      "beta": 0.5,
+      "broken_eps": 0,
+      "states": 27,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        0.9999999999999999,
+        0.01997178731439117,
+        0.0199717873143911
+      ],
+      "gap_lattice_units": 3.9134346355897867,
+      "echo_norm": 1.8313628752356376e-32,
+      "commutator_frobenius": 1.3000013562299846e-16
+    },
+    {
+      "L": 3,
+      "beta": 1,
+      "broken_eps": 0,
+      "states": 27,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        1.0,
+        0.15499060404259893,
+        0.15499060404259885
+      ],
+      "gap_lattice_units": 1.8643907829803077,
+      "echo_norm": 7.541153595298918e-33,
+      "commutator_frobenius": 1.3998691790356743e-16
+    },
+    {
+      "L": 3,
+      "beta": 2,
+      "broken_eps": 0,
+      "states": 27,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        0.9999999999999999,
+        0.6453410049226717,
+        0.6453410049226717
+      ],
+      "gap_lattice_units": 0.4379764120909876,
+      "echo_norm": 8.772617019712233e-32,
+      "commutator_frobenius": 2.136951205356459e-16
+    },
+    {
+      "L": 3,
+      "beta": 4,
+      "broken_eps": 0,
+      "states": 27,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        0.9999999999999992,
+        0.9779651365507162,
+        0.9779651365507159
+      ],
+      "gap_lattice_units": 0.022281257281368153,
+      "echo_norm": 1.2327831013286913e-31,
+      "commutator_frobenius": 2.0064124246723855e-16
+    },
+    {
+      "L": 3,
+      "beta": 8,
+      "broken_eps": 0,
+      "states": 27,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        0.9999999999999998,
+        0.9999447037875908,
+        0.9999447037875908
+      ],
+      "gap_lattice_units": 5.529774130120941e-05,
+      "echo_norm": 3.081581960253468e-33,
+      "commutator_frobenius": 1.468687012611619e-16
+    },
+    {
+      "L": 3,
+      "beta": 16,
+      "broken_eps": 0,
+      "states": 27,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        0.9999999999999998,
+        0.9999999996602378,
+        0.9999999996602377
+      ],
+      "gap_lattice_units": 3.397622183790912e-10,
+      "echo_norm": 2.7733391199176196e-32,
+      "commutator_frobenius": 5.1089351015641314e-27
+    },
+    {
+      "L": 3,
+      "beta": 2,
+      "broken_eps": 0.001,
+      "states": 27,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        0.999987115438322,
+        0.6453327592102789,
+        0.6453327592102787
+      ],
+      "gap_lattice_units": 0.4379763048229289,
+      "echo_norm": 1.739182936484683e-06,
+      "commutator_frobenius": 0.002661915974506708
+    },
+    {
+      "L": 3,
+      "beta": 2,
+      "broken_eps": 0.01,
+      "states": 27,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        0.9986367751282484,
+        0.644468203689909,
+        0.644468203689909
+      ],
+      "gap_lattice_units": 0.43796563776065417,
+      "echo_norm": 0.00017494020829799577,
+      "commutator_frobenius": 0.026700503353896635
+    },
+    {
+      "L": 3,
+      "beta": 2,
+      "broken_eps": 0.1,
+      "states": 27,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        0.8951097923767039,
+        0.5782971233442512,
+        0.578297123344251
+      ],
+      "gap_lattice_units": 0.43685859297715585,
+      "echo_norm": 0.01515158722579349,
+      "commutator_frobenius": 0.24879035919397288
+    },
+    {
+      "L": 3,
+      "beta": 2,
+      "broken_eps": 0.5,
+      "states": 27,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        0.5200998747941831,
+        0.3450416879338386,
+        0.3450416879338386
+      ],
+      "gap_lattice_units": 0.41035561572259055,
+      "echo_norm": 0.1380373719225422,
+      "commutator_frobenius": 0.7548623912630122
+    },
+    {
+      "L": 4,
+      "beta": 0.2,
+      "broken_eps": 0,
+      "states": 81,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        1.0000000000000004,
+        0.00011897760889712084,
+        0.00011897760889703983
+      ],
+      "gap_lattice_units": 9.036575243085498,
+      "echo_norm": 1.6578094836554365e-32,
+      "commutator_frobenius": 7.493523533094452e-17
+    },
+    {
+      "L": 4,
+      "beta": 0.5,
+      "broken_eps": 0,
+      "states": 81,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        1.0000000000000002,
+        0.0054186268331168535,
+        0.005418626833116656
+      ],
+      "gap_lattice_units": 5.217912847453049,
+      "echo_norm": 1.5037444305422285e-31,
+      "commutator_frobenius": 1.3797323578887531e-16
+    },
+    {
+      "L": 4,
+      "beta": 1,
+      "broken_eps": 0,
+      "states": 81,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        1.0,
+        0.08325439345273399,
+        0.08325439345273379
+      ],
+      "gap_lattice_units": 2.485854377307077,
+      "echo_norm": 3.165625871827256e-32,
+      "commutator_frobenius": 1.0473190959011933e-16
+    },
+    {
+      "L": 4,
+      "beta": 2,
+      "broken_eps": 0,
+      "states": 81,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        1.0000000000000004,
+        0.5576807854088155,
+        0.5576807854088154
+      ],
+      "gap_lattice_units": 0.5839685494546502,
+      "echo_norm": 1.4155750113427072e-32,
+      "commutator_frobenius": 1.3810131304272713e-16
+    },
+    {
+      "L": 4,
+      "beta": 4,
+      "broken_eps": 0,
+      "states": 81,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        0.9999999999999997,
+        0.9707286120197948,
+        0.9707286120197948
+      ],
+      "gap_lattice_units": 0.029708343041824205,
+      "echo_norm": 1.2445704827220638e-32,
+      "commutator_frobenius": 3.2872330448449186e-16
+    },
+    {
+      "L": 4,
+      "beta": 8,
+      "broken_eps": 0,
+      "states": 81,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        0.9999999999999998,
+        0.9999262723962787,
+        0.9999262723962786
+      ],
+      "gap_lattice_units": 7.373032173494588e-05,
+      "echo_norm": 5.623715438332778e-32,
+      "commutator_frobenius": 2.7842176707540604e-16
+    },
+    {
+      "L": 4,
+      "beta": 16,
+      "broken_eps": 0,
+      "states": 81,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        0.9999999999999997,
+        0.9999999995469838,
+        0.9999999995469837
+      ],
+      "gap_lattice_units": 4.5301629117212157e-10,
+      "echo_norm": 1.044048714879764e-52,
+      "commutator_frobenius": 3.632377408019852e-26
+    },
+    {
+      "L": 4,
+      "beta": 2,
+      "broken_eps": 0.001,
+      "states": 81,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        0.9999871154383223,
+        0.5576736597569066,
+        0.5576736597569066
+      ],
+      "gap_lattice_units": 0.5839684421865914,
+      "echo_norm": 1.7391829364844988e-06,
+      "commutator_frobenius": 0.0024844162372347966
+    },
+    {
+      "L": 4,
+      "beta": 2,
+      "broken_eps": 0.01,
+      "states": 81,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        0.998636775128247,
+        0.5569265415698518,
+        0.5569265415698516
+      ],
+      "gap_lattice_units": 0.5839577751243166,
+      "echo_norm": 0.00017494020829799694,
+      "commutator_frobenius": 0.024919648625410868
+    },
+    {
+      "L": 4,
+      "beta": 2,
+      "broken_eps": 0.1,
+      "states": 81,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        0.8951097923767033,
+        0.49974384315610704,
+        0.49974384315610704
+      ],
+      "gap_lattice_units": 0.5828507303408187,
+      "echo_norm": 0.015151587225793456,
+      "commutator_frobenius": 0.23215631282966284
+    },
+    {
+      "L": 4,
+      "beta": 2,
+      "broken_eps": 0.5,
+      "states": 81,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        0.5200998747941827,
+        0.29817277696275246,
+        0.29817277696275224
+      ],
+      "gap_lattice_units": 0.5563477530862527,
+      "echo_norm": 0.13803737192254173,
+      "commutator_frobenius": 0.7038720334538087
+    },
+    {
+      "L": 5,
+      "beta": 0.2,
+      "broken_eps": 0,
+      "states": 243,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        0.9999999999999999,
+        1.2426005622357356e-05,
+        1.2426005622270047e-05
+      ],
+      "gap_lattice_units": 11.295719053856871,
+      "echo_norm": 2.704523903772281e-31,
+      "commutator_frobenius": 3.009507759304118e-16
+    },
+    {
+      "L": 5,
+      "beta": 0.5,
+      "broken_eps": 0,
+      "states": 243,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        1.0000000000000002,
+        0.0014701496813667016,
+        0.0014701496813666222
+      ],
+      "gap_lattice_units": 6.522391059316312,
+      "echo_norm": 6.53566042207757e-32,
+      "commutator_frobenius": 5.023394977137847e-16
+    },
+    {
+      "L": 5,
+      "beta": 1,
+      "broken_eps": 0,
+      "states": 243,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        0.9999999999999993,
+        0.04472073692465617,
+        0.04472073692465607
+      ],
+      "gap_lattice_units": 3.1073179716338464,
+      "echo_norm": 6.896284616065026e-31,
+      "commutator_frobenius": 7.379393164931228e-16
+    },
+    {
+      "L": 5,
+      "beta": 2,
+      "broken_eps": 0,
+      "states": 243,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        0.9999999999999997,
+        0.4819279358382925,
+        0.4819279358382923
+      ],
+      "gap_lattice_units": 0.7299606868183127,
+      "echo_norm": 8.260735702322919e-31,
+      "commutator_frobenius": 1.338845612453872e-15
+    },
+    {
+      "L": 5,
+      "beta": 4,
+      "broken_eps": 0,
+      "states": 243,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        0.999999999999999,
+        0.9635456346812308,
+        0.9635456346812307
+      ],
+      "gap_lattice_units": 0.037135428802280254,
+      "echo_norm": 5.1024308609086174e-31,
+      "commutator_frobenius": 1.145486042557291e-15
+    },
+    {
+      "L": 5,
+      "beta": 8,
+      "broken_eps": 0,
+      "states": 243,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        1.0000000000000004,
+        0.9999078413447018,
+        0.9999078413447018
+      ],
+      "gap_lattice_units": 9.216290216868236e-05,
+      "echo_norm": 5.720015584526946e-32,
+      "commutator_frobenius": 3.5448682880313634e-16
+    },
+    {
+      "L": 5,
+      "beta": 16,
+      "broken_eps": 0,
+      "states": 243,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        1.0,
+        0.9999999994337299,
+        0.9999999994337297
+      ],
+      "gap_lattice_units": 5.66270363965152e-10,
+      "echo_norm": 1.3459595787034417e-50,
+      "commutator_frobenius": 8.847275837560187e-26
+    },
+    {
+      "L": 5,
+      "beta": 2,
+      "broken_eps": 0.001,
+      "states": 243,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        0.9999871154383209,
+        0.4819217781028893,
+        0.4819217781028892
+      ],
+      "gap_lattice_units": 0.7299605795502546,
+      "echo_norm": 1.7391829364844742e-06,
+      "commutator_frobenius": 0.0023431091961321907
+    },
+    {
+      "L": 5,
+      "beta": 2,
+      "broken_eps": 0.01,
+      "states": 243,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        0.998636775128249,
+        0.4812761450900009,
+        0.4812761450900008
+      ],
+      "gap_lattice_units": 0.7299499124879789,
+      "echo_norm": 0.00017494020829799466,
+      "commutator_frobenius": 0.023501890908551128
+    },
+    {
+      "L": 5,
+      "beta": 2,
+      "broken_eps": 0.1,
+      "states": 243,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        0.8951097923767026,
+        0.43186088723420335,
+        0.4318608872342033
+      ],
+      "gap_lattice_units": 0.7288428677044807,
+      "echo_norm": 0.01515158722579343,
+      "commutator_frobenius": 0.218911499719538
+    },
+    {
+      "L": 5,
+      "beta": 2,
+      "broken_eps": 0.5,
+      "states": 243,
+      "physical_dimension": 3,
+      "physical_eigenvalues": [
+        0.5200998747941825,
+        0.25767032805243867,
+        0.25767032805243856
+      ],
+      "gap_lattice_units": 0.7023398904499147,
+      "echo_norm": 0.13803737192254156,
+      "commutator_frobenius": 0.6632414975623544
+    }
+  ],
+  "warning": "Gap is dimensionless at finite lattice spacing; compressed eigenvalues in broken cases are diagnostics only, not an invariant-sector spectrum. No SU(3), four-dimensional or continuum claim."
+}

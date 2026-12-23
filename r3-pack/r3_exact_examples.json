@@ -1,0 +1,409 @@
+{
+  "result": "PASS",
+  "examples": [
+    {
+      "atlas_id": 259,
+      "degree": 4,
+      "polynomial": "x*y^2+x^2*y*z-y*z",
+      "change_of_variables": "u=z-y, v=x, w=y",
+      "squares": [
+        "v^2",
+        "(1+u+s1)^2",
+        "(u-1-s2)^2",
+        "u^2",
+        "(w+B)^2",
+        "(w+C+s5)^2"
+      ],
+      "A": "1-v-s1+s3+s4",
+      "B": "-1+u-s2+s4",
+      "C": "-1+u-v-s1-s2+s4",
+      "output": "A+s6",
+      "truth": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "orbit_weight": 16848,
+      "exact_cost": 6
+    },
+    {
+      "atlas_id": 55982,
+      "degree": 6,
+      "polynomial": "y^2+x*z+x^2*y+x^2*y^2*z^2",
+      "change_of_variables": "u=z, v=x, w=y",
+      "squares": [
+        "(v-u)^2",
+        "(u+v)^2",
+        "(s2-s1)^2",
+        "u^2",
+        "(w+B)^2",
+        "(w+C+s5)^2"
+      ],
+      "A": "-s2+s3+s4",
+      "B": "1+s1+s2-s3+s4",
+      "C": "-1+s1+s2+s3+s4",
+      "output": "A+s6",
+      "truth": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1,
+        2,
+        2,
+        1,
+        2,
+        0,
+        2,
+        0,
+        0,
+        2,
+        1,
+        2,
+        2,
+        1,
+        0,
+        0,
+        2
+      ],
+      "orbit_weight": 303264,
+      "exact_cost": 6
+    }
+  ],
+  "subclass_telemetry": [
+    {
+      "high_signature": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "orbits": 31,
+      "six_orbits": 1,
+      "weighted_functions": 129140163,
+      "weighted_six": 629856,
+      "six_pct": 0.4877305288827923
+    },
+    {
+      "high_signature": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "orbits": 34926,
+      "six_orbits": 3891,
+      "weighted_functions": 1631815099668,
+      "weighted_six": 186292194192,
+      "six_pct": 11.416256304400049
+    },
+    {
+      "high_signature": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "orbits": 2236,
+      "six_orbits": 45,
+      "weighted_functions": 90656394426,
+      "weighted_six": 1245960144,
+      "six_pct": 1.3743764594752759
+    },
+    {
+      "high_signature": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "orbits": 183,
+      "six_orbits": 0,
+      "weighted_functions": 3357644238,
+      "weighted_six": 0,
+      "six_pct": 0.0
+    },
+    {
+      "high_signature": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "orbits": 34926,
+      "six_orbits": 3462,
+      "weighted_functions": 1631815099668,
+      "weighted_six": 165580324416,
+      "six_pct": 10.14700283443192
+    },
+    {
+      "high_signature": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        1
+      ],
+      "orbits": 12426,
+      "six_orbits": 1548,
+      "weighted_functions": 543938366556,
+      "weighted_six": 72366675264,
+      "six_pct": 13.304204982302833
+    },
+    {
+      "high_signature": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "orbits": 612,
+      "six_orbits": 2,
+      "weighted_functions": 20145865428,
+      "weighted_six": 9552816,
+      "six_pct": 0.047418245863604803
+    },
+    {
+      "high_signature": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "orbits": 16155,
+      "six_orbits": 302,
+      "weighted_functions": 725251155408,
+      "weighted_six": 13731490656,
+      "six_pct": 1.893342816982506
+    },
+    {
+      "high_signature": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "orbits": 339,
+      "six_orbits": 11,
+      "weighted_functions": 10072932714,
+      "weighted_six": 119410200,
+      "six_pct": 1.18545614659012
+    },
+    {
+      "high_signature": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        2,
+        0,
+        1
+      ],
+      "orbits": 24078,
+      "six_orbits": 2406,
+      "weighted_functions": 1087876733112,
+      "weighted_six": 112193729856,
+      "six_pct": 10.313092140049413
+    },
+    {
+      "high_signature": [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        2,
+        0,
+        1
+      ],
+      "orbits": 2370,
+      "six_orbits": 348,
+      "weighted_functions": 90656394426,
+      "weighted_six": 15103002096,
+      "six_pct": 16.65961038007982
+    },
+    {
+      "high_signature": [
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "orbits": 1545,
+      "six_orbits": 10,
+      "weighted_functions": 60437596284,
+      "weighted_six": 347995440,
+      "six_pct": 0.5757929854866297
+    },
+    {
+      "high_signature": [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "orbits": 23031,
+      "six_orbits": 660,
+      "weighted_functions": 1087876733112,
+      "weighted_six": 31319589600,
+      "six_pct": 2.878964927433149
+    },
+    {
+      "high_signature": [
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "orbits": 11766,
+      "six_orbits": 238,
+      "weighted_functions": 543938366556,
+      "weighted_six": 11176794720,
+      "six_pct": 2.0547906540895413
+    },
+    {
+      "high_signature": [
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        2,
+        0,
+        1
+      ],
+      "orbits": 2370,
+      "six_orbits": 319,
+      "weighted_functions": 90656394426,
+      "weighted_six": 14177743632,
+      "six_pct": 15.638989088158423
+    },
+    {
+      "high_signature": [
+        2,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        2,
+        0,
+        1
+      ],
+      "orbits": 272,
+      "six_orbits": 60,
+      "weighted_functions": 6973568802,
+      "weighted_six": 2191583952,
+      "six_pct": 31.427006949031032
+    }
+  ]
+}
