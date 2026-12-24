@@ -7,6 +7,8 @@ Source: two packs made on 2026-12-19/20 during AI-assisted sessions (PRIME-ATTA)
 - `PRIME_ATTA_R4_Three_Track_Audit.zip` (5.4 MB): the same R(3) files plus `prime_atta_bounds.py` (counting bounds). The three files I needed are in `r2-and-bounds/`.
 Start with `r3-pack/PRIME_ATTA_R3_EXACT_SIX.md` (the result) and `r3-pack/PRIME_ATTA_R3_SIX_CERTIFICATE.md`.
 
+> **Note on R(4) (added 2026-12-23).** Two of the shipped files are older than the current R(4) bound. `r2-and-bounds/PRIME_ATTA_R4_THREE_TRACK_AUDIT.md` (written 2026-12-19) says 10 <= R(4) <= 16 and that its Lean draft "has NOT been compiled", and `r2-and-bounds/prime_atta_bounds.py` asserts the construction upper bound 16 for n = 4 (line 26). Both are byte-for-byte copies and are left as they were. Since then a separate Lean 4 proof that R(4) <= 15 has been checked by the Lean kernel: see the sibling repository [r4-le-15-lean4](https://github.com/AiProphet13/r4-le-15-lean4). The lower bound 10 is still only the counting argument in `prime_atta_bounds.py`: it shows that some function of 4 inputs needs 10 squarings, not which, and it is not in Lean. So read the current range as 10 <= R(4) <= 15, and read the "16" in the copied files as the older figure. The results below, R(2) = 3 and R(3) = 6, do not depend on it.
+
 ## The result as the pack states it (exact cost breakdown of all 3^27 three-input functions)
 
 | Fewest squares | Affine orbits | Functions |
